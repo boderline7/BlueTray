@@ -1,0 +1,13 @@
+# 构建产物
+BlueTray/bin/
+BlueTray/obj/
+.vs/
+
+# 发布产物（单文件自包含 exe 约 170MB，不入库）
+BlueTray-win64/
+
+# 本机临时文件
+*.user
+*.suo
+Thumbs.db
+.screenshots/
